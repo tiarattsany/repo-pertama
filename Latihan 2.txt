@@ -1,3 +1,0 @@
-Latihan 2:
-- koneksi dat dari sql ke r
-- pengenalan r-markdown
